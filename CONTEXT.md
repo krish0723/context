@@ -1,26 +1,33 @@
-# Locus — Agent Context
+# Locus
 
-Locus helps people in tech manage context switching. It uses agent graphs
-(LangGraph / agent loops) as a layer over Slack, GitHub, Jira, Email, and Notion
-so priorities stay clear across jobs and projects.
+Helps people in tech manage context switching by understanding **topics** that span tools — not by mirroring each app’s activity feed.
 
-## Product intent
+## Language
 
-- **Primary surface**: mobile (`apps/mobile`) — Expo React Native
-- **API / landing**: web (`apps/web`) — Next.js App Router
-- **Data**: Supabase PostgreSQL (same pattern as Space)
-- **Planning**: Matt Pocock skills (`/wayfinder`, `/tdd`, etc.) + Linear (Alcyon)
+**Context**:
+A bounded work identity (job, project, client) the user switches between.
+_Avoid_: Workspace, account, environment
 
-## Glossary (starter)
+**Topic**:
+A subject of work that can appear across multiple surfaces (e.g. the same initiative in Slack, GitHub, Jira, Email, Notion). Topics are correlated, not app-local events.
+_Avoid_: Thread, notification, activity, feed item
 
-| Term | Meaning |
-|------|---------|
-| Context | A bounded work identity (job, project, client) with its own tools and priorities |
-| Switch | Moving attention from one context to another; Locus should make switches cheaper and safer |
-| Agent layer | Graph/loop orchestration that reads and acts across integrated tools |
-| Frontier | Open, unblocked Wayfinder decision tickets ready to claim |
+**Surface**:
+An external tool Locus reads or acts through (Slack, GitHub, Jira, Email, Notion, …).
+_Avoid_: Integration (when you mean the tool itself), app, channel
 
-## Out of scope (for now)
+**Switch**:
+Moving attention from one Context to another.
+_Avoid_: Handoff (prefer for resume-of-state within/across Contexts), multitask
 
-- Shipping production integrations on day one
-- Replacing Slack/Jira/Notion UIs wholesale
+**Next action**:
+The single recommended thing to do now, grounded in cross-surface Topics — not “latest from Slack.”
+_Avoid_: Todo, task list, digest
+
+**Agent layer**:
+Graph/loop orchestration (e.g. LangGraph) that correlates Topics across Surfaces and proposes Next actions.
+_Avoid_: Bot, chatbot, automation script
+
+**Frontier**:
+Open, unblocked Wayfinder decision tickets ready to claim.
+_Avoid_: Backlog (that’s the whole open set, not only takeable work)
