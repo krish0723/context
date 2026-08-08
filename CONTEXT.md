@@ -5,12 +5,12 @@ Helps people in tech manage context switching by understanding **topics** that s
 ## Language
 
 **Context**:
-A bounded work identity (job, project, client) the user switches between.
-_Avoid_: Workspace, account, environment
+A bounded work identity the user switches between (job, side project, client). Answers: which world am I in? Surfaces and accounts are attached to a Context.
+_Avoid_: Workspace, account, environment, Topic
 
 **Topic**:
-A subject of work that can appear across multiple surfaces (e.g. the same initiative in Slack, GitHub, Jira, Email, Notion). Topics are correlated, not app-local events.
-_Avoid_: Thread, notification, activity, feed item
+A subject of work that lives inside exactly one Context and can appear across that Context’s Surfaces (e.g. the same initiative in Slack and GitHub). Topics are correlated across Surfaces, not app-local events. Answers: what am I working on?
+_Avoid_: Thread, notification, activity, feed item, Context
 
 **Surface**:
 An external tool Locus reads or acts through (Slack, GitHub, Jira, Email, Notion, …).
