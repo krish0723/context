@@ -1,0 +1,4 @@
+{
+  "name": "Locus",
+  "install": "cd apps/mobile && npm ci && cd ../web && npm ci"
+}

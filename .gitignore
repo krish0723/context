@@ -1,0 +1,55 @@
+# dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+# env files
+.env
+.env*.local
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# typescript
+*.tsbuildinfo
+
+# secrets / signing
+*.pem
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# --- Mobile (Expo) ---
+apps/mobile/.expo/
+apps/mobile/dist/
+apps/mobile/web-build/
+apps/mobile/expo-env.d.ts
+apps/mobile/ios/
+apps/mobile/android/
+apps/mobile/.metro-health-check*
+.kotlin/
+*.orig.*
+
+# --- Coverage ---
+apps/mobile/coverage/
+apps/web/coverage/
+
+# --- Temp / local config ---
+supabase/.temp/
+# Machine-local Cursor worktree list only — plans/skills/docs are tracked; do not broaden this to .cursor/*
+.cursor/worktrees.json
+
+# --- Web (Next.js) ---
+apps/web/.next/
+apps/web/out/
+apps/web/build/
+apps/web/.vercel
+apps/web/next-env.d.ts
+.pnp
+.pnp.*
+.vercel

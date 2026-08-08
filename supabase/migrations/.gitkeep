@@ -1,0 +1,2 @@
+-- Locus bootstrap placeholder. Add real migrations as schema is designed.
+-- Prefer running migrations manually in Supabase SQL editor for now.
