@@ -1,5 +1,7 @@
 # Locus App
 
+Repo: https://github.com/krish0723/context
+
 Mobile app that helps people in tech manage context switching — an agent layer over Slack, GitHub, Jira, Email, and Notion.
 
 ## Project Structure
